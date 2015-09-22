@@ -8,9 +8,9 @@
 2. La [compartes](#2-compartir) en los issues,
 3. Para finalmente [revisarla](#3-revisamos) en conjunto.
 
-# Ya soy speaker en ChelaJS, y todo lo que obtuve es este headline en un wiki
+# Soy speaker en ChelaJS, y todo lo que obtuve es este título en el Wiki
 
-Vamos a escuchar [tu charla](#charla) en el próximo ChelaJS, y tenemos algo de información para quienes [han presentado poco](#v0.0.x), o aquelloas que [van adquiriendo experiencia](#v0.x.0), y ¡hasta para quien [lo haga como campeón(a)](#x.0.0)!
+Vamos a escuchar [tu charla](#charla) en un próximo evento de ChelaJS, y tenemos algo de información para quienes [han presentado poco](#v0.0.x), o aquelloas que [van adquiriendo experiencia](#v0.x.0), y ¡hasta para quien [lo haga como campeón(a)](#vx.0.0)!
 
 
 ---
@@ -60,6 +60,8 @@ WIP
 
 <a name="v0.x.0"></a>
 ## Segundos pasos
+
+WIP
 
 <a name="vx.0.0"></a>
 ## Sólo los bullets
