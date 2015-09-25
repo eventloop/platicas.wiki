@@ -79,7 +79,7 @@ Finalmente, tenemos que coordinar en qué evento puedes hacerlo. Te vamos a pedi
 Vas a presentar en ChelaJS ¡YAY! Estamos agradecidos por el tiempo que te vas a tomar en preparar tu charla, practicarla y refinar tus diapositivas. En el canal de **#speakers** dentro del [slack de la comunidad](http://chat.javascriptmx.com) nos puedes encontrar para apoyarte en lo requieras: desde el flujo general de tu presentación, hasta los detalles logísticos y estéticos.
 
 <a name="v0.0.x"></a>
-### 🍼 ¿Cómo 
+### 🍼 Chela _¿cuántos?_
 
 La manera mas fácil es **contestar a estas tres preguntas**:
 
