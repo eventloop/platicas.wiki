@@ -19,19 +19,19 @@
 
 No es tanto un _proceso_ como un _experimento_; buscamos implementar y ejecutar una metodología sencilla y transparente para encontrar y refinar las charlas que nos interesa mostrar a la comunidad.
 
-A grandes rasgos, se trata de proponer charlas como Issues en este repo; habitualmente discutimos sobre las propuestas, proponiendo perspectivas que consideramos interesantes. A veces, buscamos hilar las charlas con una temática definida, si tienes una idea, avísanos! 
+A grandes rasgos, se trata de proponer charlas como [issues en este repo](https://github.com/javascriptmx/chelajs/issues); habitualmente discutimos sobre las propuestas, proponiendo perspectivas que consideramos interesantes. A veces, buscamos hilar las charlas con una temática definida, si tienes una idea ¡avísanos! 
 
 
 <a name="1-hola-idea"></a>
 ###💡Hola Idea
 
-Queremos que nos vengas a hablar de tu experiencia con cualquier herramienta relacionada a Javascript, el ecosistema y runtimes con los que lidiamos, los procesos del lenguaje, o de lo que tú creas que nos depare la exploración general de la rama tecnológica.
+Queremos que nos vengas a hablar de tu experiencia con cualquier herramienta relacionada a Javascript, el ecosistema, runtimes, y del lenguaje en sí; a veces escuchamos sobre el futuro de la industria tecnológica, a veces hablamos de diseño. Queremos escuchar de lo que has aprendido, de lo que usas, lo que no te ha funcionado, lo que te parece curioso ó 
 
-Idealmente vamos a escuchar qué te entusiasma, especialmente si consideras dominar el tema. Para darte una idea (pun intended), puedes ver las ideas propuestas por la comunidad, tanto aquellas definidas y en [búsqueda de ponentes](https://github.com/javascriptmx/chelajs/issues?q=is%3Aopen+is%3Aissue+label%3A%22se+busca+ponente%22), cómo [bosquejos de temas de los que no sabemos mucho aún](https://github.com/javascriptmx/chelajs/labels/vox%20populi) y estamos buscando quienes preparen una charla para introducirnos al tema.
+Idealmente vamos a escuchar _qué_ te entusiasma, especialmente si consideras dominar el tema. Para darte una idea (_badum-tsss_), puedes ver las ideas propuestas por la comunidad, tanto aquellas definidas y en [búsqueda de ponentes](https://github.com/javascriptmx/chelajs/issues?q=is%3Aopen+is%3Aissue+label%3A%22se+busca+ponente%22), así como las [peticiones de la comunidad](https://github.com/javascriptmx/chelajs/labels/vox%20populi).
 
-A fin de cuentas, tu plática **debe ser interesante para quien escriba Javascript**, por las razones que sean (Cada quién, pues). Buscamos principalmente **experiencias** porqué como asistentes las disfrutamos mucho; facilitan que nos veamos en una situación vagamente familiar y **aprendamos de su proceso**. Nos interesa escuchar tu punto de vista, el razonamiento detrás de tu propuesta y lo que eso dice del lenguaje o las herramientas relacionadas.
+A fin de cuentas, tu plática **debe ser interesante para quien le parezca interesante Javascript**, por las razones que sean —_cada quién, pues_. Buscamos principalmente **experiencias** porque como asistentes las disfrutamos mucho; facilitan que nos veamos en una situación vagamente familiar y **aprendamos de tu proceso**. Nos interesa escuchar tu punto de vista, el razonamiento detrás de tu propuesta y cómo todo esto se refleja en el lenguaje.
 
-¿Te gustaría hablar de algo que no detallamos aquí? Abre un issue y lo revisamos.
+¿Te gustaría hablar de algo que no detallamos aquí? [Abre un issue](https://github.com/javascriptmx/chelajs/issues) y lo revisamos.
 
 
 <a name="2-compartir"></a>
@@ -39,33 +39,12 @@ A fin de cuentas, tu plática **debe ser interesante para quien escriba Javascri
 
 Simple, entras a [los issues en https://github.com/javascriptmx/chelajs/issues](https://github.com/javascriptmx/chelajs/issues), y abres un issue nuevo. El **título** de tu issue debe ser el título de tu charla, y el contenido debe de explicar **de qué vas a hablar**, y **porqué la charla es el medio indicado**. Es decir, queremos tener una idea de cómo te vas a aproximar al tema y porqué crees que es un tema valioso para discutir en vivo.
 
-Finalmente, para tener material con qué promocionar tu charla, te pedimos que incluyas los siguientes datos:
-
-```markdown
-**Nombre de la charla**
-Por: **Tu nombre** / @TuTwitter
-
-> Biografía corta
-```
-
-Por ejemplo:
-
-```markdown
-**Javascript: lo estás haciendo mal**
-Por: **Grace Hopper** / @gracehopper
-
-> Grace Hopper inventó el primer compilador, dando inicio a la era de los lenguajes modernos. LIKE A BOSS. 
-```
-
 <a name="3-revisar"></a>
 ### 🎉 Ya presenté mi plática, ¿dónde está mi jetpack?
 
 Pronto alguien va a etiquetar tu plática y leer de qué se trata. Después de masticar unas horas la idea, puede que te hagamos algunas sugerencias y preguntas, con la intención de determinar que tan buen fit pudiese ser para un próximo evento.
 
-Finalmente, tenemos que coordinar en qué evento puedes hacerlo. Te vamos a pedir tu correo para enviarte los detalles del mismo y otra información esencial.
-
-
-
+Finalmente, tenemos que coordinar en qué evento puedes hacerlo. Te vamos a pedir tu correo para enviarte los detalles del mismo y pedirte que revises tu [_adword_](#tip-adword).
 
 
 ---
@@ -81,20 +60,20 @@ Vas a presentar en ChelaJS ¡YAY! Estamos agradecidos por el tiempo que te vas a
 <a name="v0.0.x"></a>
 ### 🍼 Chela _¿cuántos?_
 
-La manera mas fácil es **contestar a estas tres preguntas**:
+La manera mas fácil de empezar tu charla es **contestar a estas tres preguntas**:
 
 - ¿Cual es la problemática o el área de oportunidad?
 - ¿Cómo se resuelve? o ¿Deberíamos de actuar al respecto?
 - ¿Porqué es útil esto? o ¿Qué aprendimos?
 
-Las respuestas a estas preguntas pueden servirte como hilo conductor del tema, introduciendo el material gradualmente y guiando a loas asistentes hacia el tema fundamental, y las lecciones condensadas que obtenemos de este nuevo conocimiento. A manera de ejemplo, estas serían las respuestas que encontré para una plática en ChelaJS:
+Las respuestas a estas preguntas pueden servirte como hilo conductor del tema, introduciendo el material gradualmente, guiando al público al explorar el tema fundamental, hasta condensar las lecciones que aprendimos al hacerlo. A manera de ejemplo, estas serían las respuestas que encontré para una plática en ChelaJS:
 
 - _¿Cuál es la problemática?_ Usamos Javascript para todo.
 - _¿Deberíamos de actuar al respecto?_ Sí, hay muchas herramientas, mas adecuadas quizá, para tratar con problemas distintos.
 - _¿Porqué es útil esto?_ Conocer mas lenguajes nos otorga una perspectiva nueva y fortalece nuestras habilidades como programadoras.
 
 
-Una vez que tengo claro esto, puedo comenzar a profundizar en cada una de las vertientes, agregando contenido a cada una hasta que el tema esté **organizado** y explicado **cabalmente**. Por esto mismo, recomendamos que **sólo presentes material que consideras dominar**.
+Una vez que tienes claro esto, será sencillos comenzar a profundizar en cada una de las vertientes, agregando contenido a cada una hasta que el tema te parezca **organizado** y **bien explicado**. Por esto mismo, recomendamos que **sólo presentes material que consideras dominar**.
 
 
 
@@ -131,11 +110,11 @@ Vas a recibir algunas preguntas del público, te pedimos que las **repitas al mi
 
 Las preguntas pueden ser puntales _¿Y cómo se hace con jQuery?_, complejas _¿Me recomendarías tu librería para mi servicio?_, y en muy pocas ocasiones, no ser preguntas: _Richard Stallman es un troll_. Las preguntas complejas nos pueden tomar mucho tiempo, así que considera si **tienes tiempo para responder la pregunta**, indicando —en su caso— que sería mejor discutirlo mas adelante. Por otro lado, **si no sabes la respuesta a alguna pregunta, dilo**; siempre puedes indicar a través de que métodos o herramientas tú crees que se pueda responder.
 
-Si consideras que Richard Stallman es un troll o no, esto es algo que no tienes que responder ni defender postura alguna. A veces loas asistentes sólo queremos participar y olvidamos formular adecuadamente nuestras preocupaciones. Un simple _No entendí tu pregunta, a qué te refieres con (...)_, basta para lidiar con estas situaciones.
+Si no tienes interés en hablar de rms, no tienes que hacerlo ni defender postura alguna. A veces loas asistentes sólo queremos participar y olvidamos formular adecuadamente nuestras preocupaciones. Un simple _No entendí tu pregunta, a qué te refieres con (...)_, basta para lidiar con estas situaciones.
 
 
 <a name="vx.0.0"></a>
-### 🍺 No hay tiempo, dame sólo los bullets
+### 🍺 No hay tiempo para _chatear_, dame sólo los bullets
 
 ¿Eres una experta en dar pláticas? Acá están los detalles:
 
@@ -163,3 +142,22 @@ _¡Ay, Enrique! ¡Sea serio, hombre!_
 
 _EWD 420: Sobre el uso adecuado del micrófono_
 
+
+<a name="tip-adword"></a>
+## _adword_ schema
+
+```markdown
+**Nombre de la charla**
+Por: **Tu nombre** / @TuTwitter
+
+> Biografía corta
+```
+
+Por ejemplo:
+
+```markdown
+**Javascript: lo estás haciendo mal**
+Por: **Grace Hopper** / @gracehopper
+
+> Grace Hopper inventó el primer compilador, dando inicio a la era de los lenguajes modernos. LIKE A BOSS. 
+```
