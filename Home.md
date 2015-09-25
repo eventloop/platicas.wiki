@@ -133,6 +133,7 @@ Si no tienes interés en hablar de rms, no tienes que hacerlo ni defender postur
 <a name="tip-microfono"></a>
 ## Micrófonos 101
 
+A continuación una breve demostración de la técnica adecuada para hablar a un micrófono de mano en imágenes.
 
 ![\¡Ay, Enrique\! \¡Sea serio\!] (http://i.imgur.com/GgdM2sm.jpg?1)
 
@@ -141,6 +142,8 @@ _¡Ay, Enrique! ¡Sea serio, hombre!_
 ![EWD 420: Sobre el uso adecuado del micrófono](http://i.imgur.com/ps39eGg.jpg])
 
 _EWD 420: Sobre el uso adecuado del micrófono_
+
+A pesar del pésimo trabajo de photoshop hecho por el autor, nótese la distancia de ~10cm de Dijkstra al micrófono, dirigiendo la punta del mismo directamente a la fuente de la sabiduría.
 
 
 <a name="tip-adword"></a>
