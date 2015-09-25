@@ -150,7 +150,7 @@ _EWD 420: Sobre el uso adecuado del micrófono_
 **Nombre de la charla**
 Por: **Tu nombre** / @TuTwitter
 
-> Biografía corta
+> One-ish liner
 ```
 
 Por ejemplo:
