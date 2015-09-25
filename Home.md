@@ -55,7 +55,7 @@ Finalmente, tenemos que coordinar en qué evento puedes hacerlo. Te vamos a pedi
 <a name="charla"></a>
 # Soy speaker en ChelaJS, y todo lo que obtuve es este título en el Wiki
 
-Vas a presentar en ChelaJS ¡YAY! Estamos agradecidos por el tiempo que te vas a tomar en preparar tu charla, practicarla y refinar tus diapositivas. En el canal de **#speakers** dentro del [slack de la comunidad](http://chat.javascriptmx.com) nos puedes encontrar para apoyarte en lo requieras: desde el flujo general de tu presentación, hasta los detalles logísticos y estéticos.
+Vas a presentar en ChelaJS ¡YAY! Estamos agradecidos por el tiempo que te vas a tomar en preparar tu charla, practicarla y refinar tus diapositivas. Puedes contactarnos vía [Slack](#slack) para apoyarte en lo requieras: desde el flujo general de tu presentación, hasta detalles logísticos o estéticos.
 
 <a name="v0.0.x"></a>
 ### 🍼 Chela _¿cuántos?_
@@ -92,7 +92,7 @@ A todoas nos ha pasado que por los nervios a la hora de presentar, olvidamos alg
 
 Lo voy a repetir, por si estás leyendo muy rápido y te saltaste el párrafo anterior. **Practica tu plática**, **Practica tu plática un chingo**.
 
-Si en cualquier momento lo consideras necesario, entra al [canal #speakers dentro del slack de la comunidad](http://chat.javascriptmx.com), dónde te podemos dar feedback. Somos programadoreas, tenemos opiniones y el mal gusto de dárselas a todo el mundo 😜.
+Si en cualquier momento lo consideras necesario, en [Slack](#slack) te podemos dar feedback. Somos programadoreas, tenemos opiniones y el mal gusto de dárselas a todo el mundo 😜.
 
 
 #### Durante tu charla
@@ -161,3 +161,8 @@ Por: **Grace Hopper** / @gracehopper
 
 > Grace Hopper inventó el primer compilador, dando inicio a la era de los lenguajes modernos. LIKE A BOSS. 
 ```
+
+<a name="tip-slack"></a>
+## Slack
+
+Feedback para `#speakers` en [https://javascriptmx.slack.com](https://javascriptmx.slack.com). Ese hashtag es el canal, no vayan a pensar que se me sale lo millenial. Si no te has registrado, la puerta está [al fondo a la derecha](http://chat.javascriptmx.com).
