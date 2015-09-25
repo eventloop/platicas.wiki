@@ -122,7 +122,7 @@ Si no tienes interés en hablar de rms, no tienes que hacerlo ni defender postur
 - Vas a presentar en **no mas de 20 minutos**, y **no menos de 15**.
 - Acabando tu charla, vas a **responder 3 ó 4 preguntas**, repítelas al micrófono para que escuchemos hasta atrás.
 - Puedes apoyarte con una **pantalla 1080p**, a la cual te conectas con un cable terminado en **HDMI Tipo A (macho)** o vía un adaptador a **Mini DisplayPort**.
-- Te daremos un [**micrófono direcciones de mano**](#tip-microfono).
+- Te daremos un [**micrófono direccional de mano**](#tip-microfono).
 - ¡Vas a salir en [los internets](https://www.youtube.com/channel/UCsmWJI_UTYDbggvYoOATcIQ)!
 
 
@@ -150,6 +150,8 @@ _EWD 420: Sobre el uso adecuado del micrófono_
 **Nombre de la charla**
 Por: **Tu nombre** / @TuTwitter
 
+Un par de oraciones explicando de qué se trata tu charla.
+
 > One-ish liner
 ```
 
@@ -159,7 +161,11 @@ Por ejemplo:
 **Javascript: lo estás haciendo mal**
 Por: **Grace Hopper** / @gracehopper
 
-> Grace Hopper inventó el primer compilador, dando inicio a la era de los lenguajes modernos. LIKE A BOSS. 
+Sus lenguajes de alto nivel podrían aprenderle algo a mi trabajo, 
+Dijkstra es un no-va-to.
+
+> Grace Hopper inventó el primer compilador, dando inicio a la era de 
+> los lenguajes modernos. LIKE A BOSS. 
 ```
 
 <a name="tip-slack"></a>
