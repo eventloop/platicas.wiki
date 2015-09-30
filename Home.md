@@ -11,7 +11,7 @@
 
 ---
 
-
+<a name="propuesta"></a>
 # Quiero hablar en ChelaJS y no morir en el intento
 
 <a name="proceso"></a>
