@@ -19,13 +19,13 @@
 
 No es tanto un _proceso_ como un _experimento_; buscamos implementar y ejecutar una metodología sencilla y transparente para encontrar y refinar las charlas que nos interesa mostrar a la comunidad.
 
-A grandes rasgos, se trata de proponer charlas como [issues en este repo](https://github.com/javascriptmx/chelajs/issues); habitualmente discutimos sobre las propuestas, proponiendo perspectivas que consideramos interesantes. A veces, buscamos hilar las charlas con una temática definida, si tienes una idea ¡avísanos! 
+A grandes rasgos, se trata de proponer charlas como [issues en este repo](https://github.com/javascriptmx/chelajs/issues); habitualmente discutimos sobre las propuestas, proponiendo perspectivas que consideramos interesantes. A veces, buscamos charlas que formen una *narrativa*, pero no te preocupes en hacer que tu propuesta quepa en una narrativa específica, ese es nuestro trabajo. Si te gustaría proponer una narrativa ¡avísanos!
 
 
 <a name="1-hola-idea"></a>
 ###💡Hola Idea
 
-Queremos que nos vengas a hablar de tu experiencia con cualquier herramienta relacionada a Javascript, el ecosistema, runtimes, y del lenguaje en sí; a veces escuchamos sobre el futuro de la industria tecnológica, a veces hablamos de diseño. Queremos escuchar de lo que has aprendido, de lo que usas, lo que no te ha funcionado, lo que te parece curioso ó 
+Queremos que nos vengas a hablar de tu experiencia con cualquier herramienta relacionada a Javascript, el ecosistema, runtimes, y del lenguaje en sí; a veces escuchamos sobre el futuro de la industria tecnológica, a veces hablamos de diseño. Queremos escuchar de lo que has aprendido, de lo que usas, lo que no te ha funcionado, lo que te parece curioso ó terrible. **Tu idea no tiene que estar completamente aterrizada**, te podemos ayudar a irla refinando por acá o por [slack](#tip-slack).
 
 Idealmente vamos a escuchar _qué_ te entusiasma, especialmente si consideras dominar el tema. Para darte una idea (_badum-tsss_), puedes ver las ideas propuestas por la comunidad, tanto aquellas definidas y en [búsqueda de ponentes](https://github.com/javascriptmx/chelajs/issues?q=is%3Aopen+is%3Aissue+label%3A%22se+busca+ponente%22), así como las [peticiones de la comunidad](https://github.com/javascriptmx/chelajs/labels/vox%20populi).
 
