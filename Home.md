@@ -4,7 +4,7 @@
 
 1. [Tú formulas](#1-hola-idea) o [adoptas](https://github.com/javascriptmx/chelajs/issues?q=is%3Aopen+is%3Aissue+label%3A%22se+busca+ponente%22) una idea,
 2. La [compartes](#2-compartir) en los issues,
-3. Para finalmente [revisarla](#3-revisamos) en conjunto.
+3. Para finalmente [revisarla](#3-revisar) en conjunto.
 
 **¿Ya eres un speaker?** Tenemos algo de información para quienes [han presentado poco](#v0.0.x), aquellas que [van adquiriendo experiencia](#v0.x.0), y ¡hasta para quien [lo haga como campeona](#vx.0.0)!
 
