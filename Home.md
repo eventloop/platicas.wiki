@@ -2,7 +2,7 @@
 
 **¿Te interesa proponer o adoptar una plática?** [Nuestro proceso](#proceso) de selección de pláticas es muy sencillo, y consta de tres pasos:
 
-1. [Tú formulas](#1-hola-idea) o [adoptas](https://github.com/javascriptmx/chelajs/issues?q=is%3Aopen+is%3Aissue+label%3A%22se+busca+ponente%22) una idea,
+1. [Tú formulas](#1-hola-idea) o [adoptas](https://github.com/eventloop/platicas/issues?q=is%3Aopen+is%3Aissue+label%3A%22se+busca+ponente%22) una idea,
 2. La [compartes](#2-compartir) en los issues,
 3. Para finalmente [revisarla](#3-revisar) en conjunto.
 
@@ -12,14 +12,14 @@
 ---
 
 <a name="propuesta"></a>
-# Quiero hablar en ChelaJS y no morir en el intento
+# Quiero hablar en Eventloop y no morir en el intento
 
 <a name="proceso"></a>
 ### 📥 Nuestro Proceso
 
 No es tanto un _proceso_ como un _experimento_; buscamos implementar y ejecutar una metodología sencilla y transparente para encontrar y refinar las charlas que nos interesa mostrar a la comunidad.
 
-A grandes rasgos, se trata de proponer charlas como [issues en este repo](https://github.com/javascriptmx/chelajs/issues); habitualmente discutimos sobre las propuestas, proponiendo perspectivas que consideramos interesantes. A veces, buscamos charlas que formen una *narrativa*, pero no te preocupes en hacer que tu propuesta quepa en una narrativa específica, ese es nuestro trabajo. Si te gustaría proponer una narrativa ¡avísanos!
+A grandes rasgos, se trata de proponer charlas como [issues en este repo](https://github.com/eventloop/platicas/issues); habitualmente discutimos sobre las propuestas, proponiendo perspectivas que consideramos interesantes. A veces, buscamos charlas que formen una *narrativa*, pero no te preocupes en hacer que tu propuesta quepa en una narrativa específica, ese es nuestro trabajo. Si te gustaría proponer una narrativa ¡avísanos!
 
 
 <a name="1-hola-idea"></a>
@@ -27,17 +27,17 @@ A grandes rasgos, se trata de proponer charlas como [issues en este repo](https:
 
 Queremos que nos vengas a hablar de tu experiencia con cualquier herramienta relacionada a Javascript, el ecosistema, runtimes, y del lenguaje en sí; a veces escuchamos sobre el futuro de la industria tecnológica, a veces hablamos de diseño. Queremos escuchar de lo que has aprendido, de lo que usas, lo que no te ha funcionado, lo que te parece curioso ó terrible. **Tu idea no tiene que estar completamente aterrizada**, te podemos ayudar a irla refinando por acá o por [slack](#tip-slack).
 
-Idealmente vamos a escuchar _qué_ te entusiasma, especialmente si consideras dominar el tema. Para darte una idea (_badum-tsss_), puedes ver las ideas propuestas por la comunidad, tanto aquellas definidas y en [búsqueda de ponentes](https://github.com/javascriptmx/chelajs/issues?q=is%3Aopen+is%3Aissue+label%3A%22se+busca+ponente%22), así como las [peticiones de la comunidad](https://github.com/javascriptmx/chelajs/labels/vox%20populi).
+Idealmente vamos a escuchar _qué_ te entusiasma, especialmente si consideras dominar el tema. Para darte una idea (_badum-tsss_), puedes ver las ideas propuestas por la comunidad, tanto aquellas definidas y en [búsqueda de ponentes](https://github.com/eventloop/platicas/issues?q=is%3Aopen+is%3Aissue+label%3A%22se+busca+ponente%22), así como las [peticiones de la comunidad](https://github.com/eventloop/platicas/labels/vox%20populi).
 
 A fin de cuentas, tu plática **debe ser interesante para quien le parezca interesante Javascript**, por las razones que sean —_cada quién, pues_. Buscamos principalmente **experiencias** porque como asistentes las disfrutamos mucho; facilitan que nos veamos en una situación vagamente familiar y **aprendamos de tu proceso**. Nos interesa escuchar tu punto de vista, el razonamiento detrás de tu propuesta y cómo todo esto se refleja en el lenguaje.
 
-¿Te gustaría hablar de algo que no detallamos aquí? [Abre un issue](https://github.com/javascriptmx/chelajs/issues) y lo revisamos.
+¿Te gustaría hablar de algo que no detallamos aquí? [Abre un issue](https://github.com/eventloop/platicas/issues) y lo revisamos.
 
 
 <a name="2-compartir"></a>
 ### 📬 ¿Cómo propongo mi plática?
 
-Simple, entras a [los issues en https://github.com/javascriptmx/chelajs/issues](https://github.com/javascriptmx/chelajs/issues), y abres un issue nuevo. El **título** de tu issue debe ser el título de tu charla, y el contenido debe de explicar **de qué vas a hablar**, y **porqué la charla es el medio indicado**. Es decir, queremos tener una idea de cómo te vas a aproximar al tema y porqué crees que es un tema valioso para discutir en vivo.
+Simple, entras a [los issues en https://github.com/eventloop/platicas/issues](https://github.com/eventloop/platicas/issues), y abres un issue nuevo. El **título** de tu issue debe ser el título de tu charla, y el contenido debe de explicar **de qué vas a hablar**, y **porqué la charla es el medio indicado**. Es decir, queremos tener una idea de cómo te vas a aproximar al tema y porqué crees que es un tema valioso para discutir en vivo.
 
 <a name="3-revisar"></a>
 ### 🎉 Ya presenté mi plática, ¿dónde está mi jetpack?
@@ -53,12 +53,12 @@ Finalmente, tenemos que coordinar en qué evento puedes hacerlo. Te vamos a pedi
 
 
 <a name="charla"></a>
-# Soy speaker en ChelaJS, y todo lo que obtuve es este título en el Wiki
+# Soy speaker en Eventloop, y todo lo que obtuve es este título en el Wiki
 
-Vas a presentar en ChelaJS ¡YAY! Estamos agradecidos por el tiempo que te vas a tomar en preparar tu charla, practicarla y refinar tus diapositivas. Puedes contactarnos vía [Slack](#slack) para apoyarte en lo requieras: desde el flujo general de tu presentación, hasta detalles logísticos o estéticos.
+Vas a presentar en Eventloop ¡YAY! Estamos agradecidos por el tiempo que te vas a tomar en preparar tu charla, practicarla y refinar tus diapositivas. Puedes contactarnos vía [Slack](#slack) para apoyarte en lo requieras: desde el flujo general de tu presentación, hasta detalles logísticos o estéticos.
 
 <a name="v0.0.x"></a>
-### 🍼 Chela _¿cuántos?_
+### 🍼 Event _¿cuántos?_
 
 La manera mas fácil de empezar tu charla es **contestar a estas tres preguntas**:
 
@@ -66,7 +66,7 @@ La manera mas fácil de empezar tu charla es **contestar a estas tres preguntas*
 - ¿Cómo se resuelve? o ¿Deberíamos de actuar al respecto?
 - ¿Porqué es útil esto? o ¿Qué aprendimos?
 
-Las respuestas a estas preguntas pueden servirte como hilo conductor del tema, introduciendo el material gradualmente, guiando al público al explorar el tema fundamental, hasta condensar las lecciones que aprendimos al hacerlo. A manera de ejemplo, estas serían las respuestas que encontré para una plática en ChelaJS:
+Las respuestas a estas preguntas pueden servirte como hilo conductor del tema, introduciendo el material gradualmente, guiando al público al explorar el tema fundamental, hasta condensar las lecciones que aprendimos al hacerlo. A manera de ejemplo, estas serían las respuestas que encontré para una plática en Eventloop:
 
 - _¿Cuál es la problemática?_ Usamos Javascript para todo.
 - _¿Deberíamos de actuar al respecto?_ Sí, hay muchas herramientas, mas adecuadas quizá, para tratar con problemas distintos.
