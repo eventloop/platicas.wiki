@@ -135,7 +135,7 @@ Si no tienes interés en hablar de rms, no tienes que hacerlo ni defender postur
 
 A continuación una breve demostración de la técnica adecuada para hablar a un micrófono de mano en imágenes.
 
-![\¡Ay, Enrique\! \¡Sea serio\!] (http://i.imgur.com/GgdM2sm.jpg?1)
+![¡Ay, Enrique! ¡Sea serio!](http://i.imgur.com/GgdM2sm.jpg?1)
 
 _¡Ay, Enrique! ¡Sea serio, hombre!_
 
